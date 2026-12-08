@@ -1,0 +1,32 @@
+# Credenciales
+.env
+.env.*
+!.env.example
+secrets/
+*.key
+*.pem
+
+# Minecraft
+*.jar
+*.zip
+*.tar.gz
+**/data/
+**/world/
+**/mods/
+**/logs/
+**/backups/
+
+# Ansible
+*.retry
+.vault_pass
+.vault-password
+.vault_password
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Archivos temporales
+*.tmp
+*.swp
